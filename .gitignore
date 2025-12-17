@@ -1,0 +1,23 @@
+# --- Entornos Virtuales ---
+venv/
+env/
+.env
+
+# --- Archivos de Sistema y Python ---
+__pycache__/
+*.pyc
+.DS_Store
+
+# --- Base de Datos Local ---
+*.db
+*.sqlite3
+
+# --- Carpetas de Archivos Subidos/Procesados ---
+uploads/
+processed/
+predictions/
+runs/
+
+# --- IDEs ---
+.vscode/
+.idea/
